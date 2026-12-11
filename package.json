@@ -1,0 +1,20 @@
+{
+  "name": "uptime-protocol",
+  "version": "1.0.0",
+  "description": "Robot-fleet financing on Arbitrum: robot passports, device-signed uptime, customer sign-off and an ERC-4626 vault waterfall",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "build:remix": "hardhat compile && node scripts/build-remix.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.6.1",
+    "ethers5": "npm:ethers@^5.8.0",
+    "hardhat": "^2.30.0",
+    "solc": "^0.8.28"
+  }
+}
